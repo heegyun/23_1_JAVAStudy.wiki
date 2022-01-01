@@ -25,20 +25,19 @@ public class 클래스명 {
     ...
 }
 
-***
 * 소스코드의 가장 바깥쪽 영역은 class 블록이다. 클래스명은 소스파일의 이름(클래스명.java)과 동일하게 사용해야 한다.
+
+***
 
 4. 소스코드의 예
 
-*** 
+> public class MyClass{
 
-public class MyClass{
+>    public static void main(String[] args) {
 
-   public static void main(String[] args) {
+>        System.out.println("안녕, 자바");
 
-       System.out.println("안녕, 자바");
-
-    }
-}
+>     }
+> }
 
 
