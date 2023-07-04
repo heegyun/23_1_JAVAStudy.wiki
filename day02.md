@@ -1,6 +1,6 @@
 # day 02 
 **1. 제어문**
-* [if문](https://www.oracle.com/java/technologies/downloads/)
+* [if문](https://github.com/heegyun/23_1_JAVAStudy/blob/master/src/my/day03/IfTest.java)
 * [switch문](https://www.jetbrains.com/ko-kr/idea/download/)
 
 **2. 따라해보기**
