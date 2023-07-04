@@ -1,6 +1,6 @@
 # day 02 
 **1. 제어문**
-* [if문]
+* [if문](https://github.com/heegyun/23_1_JAVAStudy/blob/master/src/my/day03/javastudy03.txt)
 * [switch문]
 
 **2. 따라해보기**
