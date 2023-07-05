@@ -1,4 +1,4 @@
-# day 01 
+# day01 
 **1. 자바환경설정**
 * [JDK 설치](https://www.oracle.com/java/technologies/downloads/)
 * [InteliJ 설치](https://www.jetbrains.com/ko-kr/idea/download/)
