@@ -3,7 +3,9 @@
 
 * 객체
 **[개념1 - 캐릭터 객체 정보를 안 묶은 버전](https://replit.com/@chasaem/WryFakePrinters#Main.java)**
+
 **[개념2 - 캐릭터 객체 정보를 배열로 묶은 버전](https://replit.com/@chasaem/WryFakePrinters#Main.java)**
   * 편하긴 하지만 이름 같은 속성은 추가가 불가능 하다.
+
 **[개념3 - 캐릭터 객체 정보를 캐릭터 클래스로 만든 객체로 묶은 버전](https://replit.com/@chasaem/WryFakePrinters#Main.java)**
 
