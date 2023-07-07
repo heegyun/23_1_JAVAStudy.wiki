@@ -32,14 +32,11 @@ public class 클래스명 {
 ***
 
 **4. 소스코드의 예**
-
-> public class MyClass{
-
->    public static void main(String[] args) {
-
->        System.out.println("안녕, 자바");
-
->     }
-> }
-
+```
+ public class MyClass {   
+  public static void main(String[] args) {   
+    System.out.println("안녕, 자바");   
+    }   
+  }   
+```
 
