@@ -1,0 +1,21 @@
+# day04: 메소드 정의 
+- [문제 - 구구단을 만들어주세요](https://repl.it/@jangka512/EqualThankfulCases)
+- [문제 - 정답](https://repl.it/@jangka512/LightPungentDevices)
+- [문제 - 정답 v2](https://repl.it/@jangka512/FriendlySeriousDifferences)
+- [문제 - 매개변수를 사용해서 문제를 풀어주세요.](https://repl.it/@jangka512/HonoredEmotionalPlans)
+- [문제 - 정답](https://repl.it/@jangka512/MoralIntentBloatware)
+- [문제 - 함수를 실행하면 값을 돌려주도록 만들어주세요.](https://repl.it/@jangka512/SleepyUnwelcomeQuerylanguage)
+- [문제 - 정답](https://repl.it/@jangka512/HalfImportantVariables)
+- [문제 - 1부터 n까지의 합을 반환하는 함수](https://repl.it/@jangka512/JAVA-5-18-04-20-1)
+- [문제 - 정답](https://repl.it/@jangka512/JAVA-5-18-04-20-2)
+- [문제 - n부터 m까지의 합을 반환하는 함수](https://repl.it/@jangka512/JAVA-5-18-04-20-1)
+- [문제 - 정답](https://repl.it/@jangka512/JAVA-5-18-04-20-2)
+- [문제 - n부터 m까지의 합을 반환하는 함수](https://repl.it/@jangka512/JAVA-5-18-04-20-3)
+- [문제 - 정답](https://repl.it/@jangka512/JAVA-5-18-04-20-4)
+- 상속시작
+- [문제 - `숨쉬다`라는 기능을 중복하지 않고 문제를 풀어주세요.](https://repl.it/@jangka512/JAVA-5-18-04-24-1)
+- [문제 - 정답](https://repl.it/@jangka512/JAVA-5-18-04-24-2)
+- [문제 - 오리 시뮬레이션 만들기 1](https://repl.it/@jangka512/JAVA-5-18-04-20-5)
+- [문제 - 정답](https://repl.it/@jangka512/JAVA-5-18-04-20-6)
+- [문제 - 오리 시뮬레이션 만들기 2](https://repl.it/@jangka512/JAVA-5-18-04-20-7)
+
